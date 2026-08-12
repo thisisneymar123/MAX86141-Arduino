@@ -35,10 +35,10 @@ The library's public API and dual-channel FIFO path were built in an isolated te
 
 | Target | Framework | Result | Artifact | SHA-256 |
 | --- | --- | --- | ---: | --- |
-| Adafruit Feather nRF52840 | `framework-arduinoadafruitnrf52 1.10700.0` (Arduino core 1.7.0) | success | `firmware.hex`, 162,589 B | `C3B67859ECE205AE3F2C9CFECE6ED319D11BAA508936744E9DA867846E7C9A59` |
-| ESP32 Dev Module | `framework-arduinoespressif32 3.20017.0` | success | `firmware.bin`, 277,792 B | `7E56952F974B0BCE7EB26D264E0E27C17B18995BEFA317B42176A110E1584C56` |
+| Adafruit Feather nRF52840 | `framework-arduinoadafruitnrf52 1.10700.0` (Arduino core 1.7.0) | success | `firmware.hex`, 164,135 B | `691718B9FBE1FE37292F175B378AD6E3A965C1373B003388A15026F47A64E592` |
+| ESP32 Dev Module | `framework-arduinoespressif32 3.20017.0` | success | `firmware.bin`, 277,824 B | `F13ED55B291FACB6C0F3FF97D5499C9553CC275274005FFF776AEE298E1C94B9` |
 
-The target harness compiles initialization, verified dual-channel configuration, LED-current conversion, and fixed-capacity FIFO reading. Both checked-in examples were also independently compiled for the nRF52840 target; `RegisterProbe` used 8,760 B RAM / 55,400 B flash and `DualChannelBasic` used 9,784 B RAM / 58,800 B flash.
+The target harness compiles initialization, verified dual-channel configuration, LED-current conversion, and fixed-capacity FIFO reading. The final nRF52840 target build used 9,784 B RAM / 58,328 B flash. Both checked-in examples were also independently compiled for the nRF52840 target before the final fail-safe change; `RegisterProbe` used 8,760 B RAM / 55,400 B flash and `DualChannelBasic` used 9,784 B RAM / 58,800 B flash.
 
 An additional direct Cortex-M4 compile of `MAX86141.cpp` completed with `-Wall -Wextra -Werror`, `-fno-exceptions`, and `-fno-rtti`. The firmware was built but not uploaded, because no MAX86141 target was connected.
 
