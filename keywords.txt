@@ -1,0 +1,6 @@
+MAX86141	KEYWORD1
+begin	KEYWORD2
+configure	KEYWORD2
+readFIFO	KEYWORD2
+readTemperature	KEYWORD2
+
