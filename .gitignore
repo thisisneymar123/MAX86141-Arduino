@@ -1,0 +1,5 @@
+build/
+.pio/
+tests/build/
+tests/*.exe
+tests/*.o
